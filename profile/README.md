@@ -15,7 +15,7 @@ Soft launched on 27 December 2026, DevOps Tribune publishes Kubernetes troublesh
 
 - Website: https://www.devopstribune.com/?utm_source=github&utm_medium=referral&utm_campaign=soft_launch
 - Featured runbook: [cert-manager, DigiCert and Traefik TLS renewal](https://www.devopstribune.com/articles/cert-manager-digicert-traefik/?utm_source=github&utm_medium=referral&utm_campaign=soft_launch)
-- YouTube: https://www.youtube.com/@devopstribuneofficial
+- YouTube: [@devopstribuneofficial](https://www.youtube.com/@devopstribuneofficial)<br><br>[![Watch: DevOps Tribune Is Live](https://img.youtube.com/vi/TkOe-j00IiY/maxresdefault.jpg)](https://youtu.be/TkOe-j00IiY)<br>▶️ **Watch:** [DevOps Tribune Is Live: 144 Kubernetes, SRE & Platform Engineering Runbooks](https://youtu.be/TkOe-j00IiY)
 
 ## Get involved
 
